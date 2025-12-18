@@ -1,0 +1,117 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: #fff;
+    min-height: 100vh;
+    padding: 40px 20px;
+    direction: rtl;
+}
+
+/* CONTAINER */
+.container {
+    max-width: 900px;
+    margin: auto;
+}
+
+/* HEADINGS */
+h2,
+h3 {
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+/* AUTH BOX */
+.auth-box,
+.post-box {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(10px);
+    border-radius: 16px;
+    padding: 20px;
+    margin-bottom: 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+/* INPUTS */
+input {
+    width: 100%;
+    padding: 12px 14px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    background: rgba(255, 255, 255, 0.15);
+    color: #fff;
+    font-size: 14px;
+}
+
+input::placeholder {
+    color: #ccc;
+}
+
+/* BUTTONS */
+button {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    background: linear-gradient(135deg, #00c6ff, #0072ff);
+    color: #fff;
+    font-size: 15px;
+    font-weight: bold;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+/* POSTS */
+.posts {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.post {
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 14px;
+    padding: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+    transition: transform 0.2s;
+}
+
+.post:hover {
+    transform: translateY(-5px);
+}
+
+.post .email {
+    font-size: 12px;
+    color: #9adfff;
+    margin-bottom: 6px;
+}
+
+.post .content {
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+
+.post .meta {
+    font-size: 13px;
+    color: #ddd;
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+    body {
+        padding: 20px 10px;
+    }
+}
